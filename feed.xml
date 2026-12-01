@@ -15,16 +15,16 @@
       <title>現在、雨は降っていません</title>
 
       <description><![CDATA[
-Date=2026-12-01 07:00
+Date=2026-12-01 19:40
 Type=observation
 Rainfall=0.0
 IsRaining=false
 Message=現在、雨は降っていません
 ]]></description>
 
-      <guid>2026-11-30T22:08:57.333529+00:00</guid>
+      <guid>2026-12-01T10:46:18.986583+00:00</guid>
 
-      <pubDate>Mon, 30 Nov 2026 22:08:57 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 10:46:18 +0000</pubDate>
 
     </item>
 
