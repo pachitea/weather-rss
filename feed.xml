@@ -12,19 +12,19 @@
 
     <item>
 
-      <title>現在、雨が降っています</title>
+      <title>現在、雨は降っていません</title>
 
       <description><![CDATA[
-Date=2026-12-15 00:40
+Date=2026-12-15 21:05
 Type=observation
-Rainfall=1.05
-IsRaining=true
-Message=現在、雨が降っています
+Rainfall=0.0
+IsRaining=false
+Message=現在、雨は降っていません
 ]]></description>
 
-      <guid>2026-12-14T15:49:45.434974+00:00</guid>
+      <guid>2026-12-15T12:14:28.723290+00:00</guid>
 
-      <pubDate>Mon, 14 Dec 2026 15:49:45 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 12:14:28 +0000</pubDate>
 
     </item>
 
